@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Certificados</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div class="panel">
+  <h2>Datos del Certificado</h2>
+
+  <input type="text" id="inputNombre" placeholder="Nombre del alumno">
+  <input type="text" id="inputCurso" placeholder="Curso">
+  <input type="date" id="inputFecha">
+
+  <button id="btnImprimir">Imprimir</button>
+  <button id="btnPDF">Descargar PDF</button>
+</div>
+
+<!-- CERTIFICADO -->
+<div id="certificado">
+
+  <div class="top-bar"></div>
+
+  <h3 class="logo">FACULTAD POLITECNICA</h3>
+
+  <h1>CERTIFICADO</h1>
+  <h2>DE RECONOCIMIENTO</h2>
+
+  <p class="texto">Otorgado a</p>
+
+  <h2 id="nombreVista">Nombre del alumno</h2>
+
+  <p class="descripcion">
+    Por haber culminado satisfactoriamente el curso de
+    <span id="cursoVista">---</span>.
+  </p>
+
+  <p class="fecha" id="fechaVista">Fecha</p>
+
+  <div class="firmas">
+    <div>
+      <div class="linea"></div>
+      <p>Rector</p>
+    </div>
+    <div>
+      <div class="linea"></div>
+      <p>Decano</p>
+    </div>
+  </div>
+
+  <div class="bottom-bar"></div>
+
+</div>
+
+<!-- LIBRERÍA PDF -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+
+<!-- JS -->
+<script src="js/script.js"></script>
+
+</body>
+</html>
